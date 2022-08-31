@@ -12,7 +12,7 @@ To use this module in your Terraform, use the below source value.
 
 ```hcl
 module "my_terraform-aws-vpc" {
-  source = "s3::https://forto-terrform-modules-demo.s3.eu-west-1.amazonaws.com/terraform-aws-vpc-0.0.1.zip"
+  source = "s3::https://forto-terrform-modules-demo.s3.eu-west-1.amazonaws.com/terraform-aws-vpc-0.1.0.zip"
 
   # also any inputs for the module (see below)
 }
@@ -408,6 +408,14 @@ No modules.
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## 0.1.0 (2022-08-31)
+* PR [#3](https://github.com/audunsolemdal/terraform-modules-demo/pull/3) - test
+
+```
+asd: Replace this inner text with a useful message
+for users of the affected modules!
+```
+
 ## 0.0.1 (2022-08-31)
 * PR [#2](https://github.com/audunsolemdal/terraform-modules-demo/pull/2) - Attempt using pat
 
@@ -415,4 +423,3 @@ No modules.
 agg Replace this inner text with a useful message
 for users of the affected modules!
 ```
-
