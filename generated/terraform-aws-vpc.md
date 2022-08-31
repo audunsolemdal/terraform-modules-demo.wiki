@@ -409,6 +409,14 @@ No modules.
 # Changelog
 <!-- CHANGELOG MARKER -->
 ## 0.1.0 (2022-08-31)
+* PR [#7](https://github.com/audunsolemdal/terraform-modules-demo/pull/7) - test
+
+```
+aaa: Replace this inner text with a useful message
+for users of the affected modules!
+```
+
+## 0.1.0 (2022-08-31)
 * PR [#6](https://github.com/audunsolemdal/terraform-modules-demo/pull/6) - test
 
 ```
